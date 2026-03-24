@@ -1,4 +1,4 @@
-# Through The Lens — Photography Portfolio Website
+# Plutoshots  — Photography Portfolio Website
 
 ## Project Overview
 A full photography portfolio website featuring black & white photography, color photography, and a personal photoshoot booking section.
