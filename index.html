@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Through The Lens | Photography Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ====== NAVIGATION ====== -->
+  <nav id="navbar">
+    <div class="nav-logo">Through The Lens</div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#bw-gallery">Black &amp; White</a></li>
+      <li><a href="#color-gallery">Color</a></li>
+      <li><a href="#photoshoots">Photoshoots</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <section id="hero">
+    <div class="hero-bg" style="background-image: url('https://www.genspark.ai/api/files/s/TOb3zStC')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-sub">Photography Portfolio</p>
+      <h1 class="hero-title">Through The Lens</h1>
+      <p class="hero-desc">Capturing the raw beauty of the world — in shadow, in light, in color.</p>
+      <div class="hero-cta-group">
+        <a href="#bw-gallery" class="btn btn-outline">View Gallery</a>
+        <a href="#photoshoots" class="btn btn-fill">Book a Session</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ====== BLACK & WHITE GALLERY ====== -->
+  <section id="bw-gallery" class="section">
+    <div class="section-header">
+      <span class="section-tag">Gallery</span>
+      <h2 class="section-title">Black &amp; White</h2>
+      <p class="section-desc">Stories told in shadow and light — where every shade of grey holds meaning.</p>
+    </div>
+
+    <!-- Category Filter -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="architecture">Architecture</button>
+      <button class="filter-btn" data-filter="portrait">Portrait</button>
+      <button class="filter-btn" data-filter="street">Street & Life</button>
+      <button class="filter-btn" data-filter="landscape">Landscape</button>
+    </div>
+
+    <div class="gallery-grid" id="bwGrid">
+
+      <!-- Architecture -->
+      <div class="gallery-item" data-category="architecture" data-src="https://www.genspark.ai/api/files/s/Pz4jdI5Y" data-caption="Urban Corner — Washington D.C.">
+        <img src="https://www.genspark.ai/api/files/s/Pz4jdI5Y" alt="Modern corner building Washington DC" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Urban Corner</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="architecture" data-src="https://www.genspark.ai/api/files/s/Oqfmo9rg" data-caption="Classical Baroque — Government Building">
+        <img src="https://www.genspark.ai/api/files/s/Oqfmo9rg" alt="Baroque government building with tower" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Classical Baroque</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="architecture" data-src="https://www.genspark.ai/api/files/s/ioEQrkYF" data-caption="National City Christian Church — D.C.">
+        <img src="https://www.genspark.ai/api/files/s/ioEQrkYF" alt="National City Christian Church" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>City Church</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="architecture" data-src="https://www.genspark.ai/api/files/s/TOb3zStC" data-caption="Teatre Martí i Soler — Valencia">
+        <img src="https://www.genspark.ai/api/files/s/TOb3zStC" alt="Valencia arts center interior architecture" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Teatre Martí i Soler</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="architecture" data-src="https://www.genspark.ai/api/files/s/uayfl0zE" data-caption="City of Arts & Sciences — Valencia">
+        <img src="https://www.genspark.ai/api/files/s/uayfl0zE" alt="Futuristic Valencia architecture spine detail" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>City of Arts & Sciences</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="architecture" data-src="https://www.genspark.ai/api/files/s/cegce6XI" data-caption="The Dome — L'Hemisfèric Valencia">
+        <img src="https://www.genspark.ai/api/files/s/cegce6XI" alt="Valencia hemisferic dome building" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>The Dome</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="architecture" data-src="https://www.genspark.ai/api/files/s/nHqrcgi8" data-caption="Skeletal Structure — Valencia">
+        <img src="https://www.genspark.ai/api/files/s/nHqrcgi8" alt="Valencia arts sciences interior skeletal structure" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Skeletal Structure</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="architecture" data-src="https://www.genspark.ai/api/files/s/xAEAMnQk" data-caption="Mosaic Passage — City of Arts">
+        <img src="https://www.genspark.ai/api/files/s/xAEAMnQk" alt="Valencia mosaic wall passage architecture" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Mosaic Passage</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="architecture" data-src="https://www.genspark.ai/api/files/s/Us8JBCPw" data-caption="El Morro Lighthouse — Puerto Rico">
+        <img src="https://www.genspark.ai/api/files/s/Us8JBCPw" alt="El Morro lighthouse Puerto Rico" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>El Morro Lighthouse</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="architecture" data-src="https://www.genspark.ai/api/files/s/YlOZqis4" data-caption="Islamic Minaret — Morocco">
+        <img src="https://www.genspark.ai/api/files/s/YlOZqis4" alt="Moroccan mosque minaret" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Islamic Minaret</span>
+        </div>
+      </div>
+
+      <!-- Portrait -->
+      <div class="gallery-item" data-category="portrait" data-src="https://www.genspark.ai/api/files/s/Lb2ebwLL" data-caption="Dreaming — Portrait in Low Light">
+        <img src="https://www.genspark.ai/api/files/s/Lb2ebwLL" alt="Woman portrait looking upward in low light" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Dreaming</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="portrait" data-src="https://www.genspark.ai/api/files/s/GDv9awZi" data-caption="The Accordionist — Live Performance">
+        <img src="https://www.genspark.ai/api/files/s/GDv9awZi" alt="Man playing accordion on stage" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>The Accordionist</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="portrait" data-src="https://www.genspark.ai/api/files/s/0IC8wui0" data-caption="The Didgeridoo — Street Musician">
+        <img src="https://www.genspark.ai/api/files/s/0IC8wui0" alt="Man playing didgeridoo sitting outside" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>The Didgeridoo</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="portrait" data-src="https://www.genspark.ai/api/files/s/hlpWmvXl" data-caption="Masked — Winter Sport Identity">
+        <img src="https://www.genspark.ai/api/files/s/hlpWmvXl" alt="Person wearing ski goggles and face mask" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Masked</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="portrait" data-src="https://www.genspark.ai/api/files/s/zxu5PpPz" data-caption="Hands First — Attitude & Style">
+        <img src="https://www.genspark.ai/api/files/s/zxu5PpPz" alt="Woman with long nails posing with hands forward" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Hands First</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="portrait" data-src="https://www.genspark.ai/api/files/s/t3K9FZu7" data-caption="Wrapped in Grace — Street Portrait">
+        <img src="https://www.genspark.ai/api/files/s/t3K9FZu7" alt="Woman with headscarf low angle portrait" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Wrapped in Grace</span>
+        </div>
+      </div>
+
+      <!-- Street & Life -->
+      <div class="gallery-item" data-category="street" data-src="https://www.genspark.ai/api/files/s/PhyuSINo" data-caption="Fishing Harbor — West Africa">
+        <img src="https://www.genspark.ai/api/files/s/PhyuSINo" alt="Busy fishing harbor West Africa black and white" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Fishing Harbor</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="street" data-src="https://www.genspark.ai/api/files/s/K95Sw1wU" data-caption="Rainy Tarmac — Delta Airport">
+        <img src="https://www.genspark.ai/api/files/s/K95Sw1wU" alt="Delta airport rainy tarmac view" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Rainy Tarmac</span>
+        </div>
+      </div>
+
+      <!-- Art & Sculpture -->
+      <div class="gallery-item" data-category="architecture" data-src="https://www.genspark.ai/api/files/s/BiH2E98K" data-caption="Winged Victory — Sculpture Detail">
+        <img src="https://www.genspark.ai/api/files/s/BiH2E98K" alt="Winged angel sculpture with horse" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Winged Victory</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="architecture" data-src="https://www.genspark.ai/api/files/s/TO79EKEJ" data-caption="Diana the Huntress — Bronze Statue">
+        <img src="https://www.genspark.ai/api/files/s/TO79EKEJ" alt="Diana huntress bronze statue atop pedestal" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Diana the Huntress</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="architecture" data-src="https://www.genspark.ai/api/files/s/dLNcjukJ" data-caption="Saint in the Niche — Cathedral Relief">
+        <img src="https://www.genspark.ai/api/files/s/dLNcjukJ" alt="Cathedral niche religious statue baroque" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Saint in the Niche</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="street" data-src="https://www.genspark.ai/api/files/s/XGjInrGE" data-caption="The Birdcage — Museum Painting">
+        <img src="https://www.genspark.ai/api/files/s/XGjInrGE" alt="Classical painting two women with birdcage museum" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>The Birdcage</span>
+        </div>
+      </div>
+
+      <!-- Landscape -->
+      <div class="gallery-item" data-category="landscape" data-src="https://www.genspark.ai/api/files/s/zhlbGTA3" data-caption="Still Waters — Sunset Dock Silhouette">
+        <img src="https://www.genspark.ai/api/files/s/zhlbGTA3" alt="Boats and dock silhouette at sunset black and white" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Still Waters</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="landscape" data-src="https://www.genspark.ai/api/files/s/xDwrkAp5" data-caption="Cliffs of Moher — Ireland">
+        <img src="https://www.genspark.ai/api/files/s/xDwrkAp5" alt="Cliffs of Moher dramatic black and white" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Cliffs of Moher</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="architecture" data-src="https://www.genspark.ai/api/files/s/J3sf7Lnu" data-caption="Neptune & The Opera House — Valencia">
+        <img src="https://www.genspark.ai/api/files/s/J3sf7Lnu" alt="Neptune statue in front of Valencia opera house" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Neptune & The Opera</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="landscape" data-src="https://www.genspark.ai/api/files/s/hbhdvYvT" data-caption="The Wheel — Orlando Eye">
+        <img src="https://www.genspark.ai/api/files/s/hbhdvYvT" alt="Ferris wheel against dark sky black and white" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>The Wheel</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="landscape" data-src="https://www.genspark.ai/api/files/s/8BOgEOL6" data-caption="Winter Silence — Snowy Estate">
+        <img src="https://www.genspark.ai/api/files/s/8BOgEOL6" alt="Snowy property viewed from covered porch" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Winter Silence</span>
+        </div>
+      </div>
+
+    </div><!-- /gallery-grid -->
+  </section>
+
+  <!-- ====== COLOR GALLERY ====== -->
+  <section id="color-gallery" class="section section-dark">
+    <div class="section-header">
+      <span class="section-tag">Gallery</span>
+      <h2 class="section-title">In Color</h2>
+      <p class="section-desc">The world alive with hue — vivid landscapes, warm sunsets, and vibrant streets.</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all-color">All</button>
+      <button class="filter-btn" data-filter="sunset">Sunsets</button>
+      <button class="filter-btn" data-filter="travel">Travel</button>
+      <button class="filter-btn" data-filter="nature">Nature</button>
+    </div>
+
+    <div class="gallery-grid" id="colorGrid">
+
+      <!-- Sunsets -->
+      <div class="gallery-item color-item" data-category="sunset" data-src="https://www.genspark.ai/api/files/s/bWPO9EC1" data-caption="Fortress Sunset — El Morro, Puerto Rico">
+        <img src="https://www.genspark.ai/api/files/s/bWPO9EC1" alt="Orange sunset over fortress silhouette" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Fortress Sunset</span>
+        </div>
+      </div>
+
+      <div class="gallery-item color-item" data-category="sunset" data-src="https://www.genspark.ai/api/files/s/Im6hfbNu" data-caption="Golden Hour — Mediterranean Coast">
+        <img src="https://www.genspark.ai/api/files/s/Im6hfbNu" alt="Golden sunset over Mediterranean city and bay" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Golden Hour</span>
+        </div>
+      </div>
+
+      <div class="gallery-item color-item" data-category="sunset" data-src="https://www.genspark.ai/api/files/s/R3cQ0S9G" data-caption="Sierra Sunset — Spanish Hills">
+        <img src="https://www.genspark.ai/api/files/s/R3cQ0S9G" alt="Sunset over Spanish hills and trees" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Sierra Sunset</span>
+        </div>
+      </div>
+
+      <div class="gallery-item color-item" data-category="sunset" data-src="https://www.genspark.ai/api/files/s/PRKT14Sq" data-caption="Waterfront Dusk — Alicante">
+        <img src="https://www.genspark.ai/api/files/s/PRKT14Sq" alt="Colorful dusk over Alicante waterfront from castle" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Waterfront Dusk</span>
+        </div>
+      </div>
+
+      <div class="gallery-item color-item" data-category="sunset" data-src="https://www.genspark.ai/api/files/s/JZvKZllQ" data-caption="Blue Hour — Castle Hillside">
+        <img src="https://www.genspark.ai/api/files/s/JZvKZllQ" alt="Blue and orange sunset from castle hillside" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Blue Hour</span>
+        </div>
+      </div>
+
+      <!-- Travel -->
+      <div class="gallery-item color-item" data-category="travel" data-src="https://www.genspark.ai/api/files/s/PedrOkEe" data-caption="Evening Church — Mediterranean Town">
+        <img src="https://www.genspark.ai/api/files/s/PedrOkEe" alt="Church tower at dusk through palm leaves" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Evening Church</span>
+        </div>
+      </div>
+
+      <div class="gallery-item color-item" data-category="travel" data-src="https://www.genspark.ai/api/files/s/7eHH2FlS" data-caption="Castle Steps — Night Walk">
+        <img src="https://www.genspark.ai/api/files/s/7eHH2FlS" alt="Illuminated stone castle steps at night" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Castle Steps</span>
+        </div>
+      </div>
+
+      <div class="gallery-item color-item" data-category="travel" data-src="https://www.genspark.ai/api/files/s/WwS0ezl3" data-caption="Old San Juan — Colorful Streets">
+        <img src="https://www.genspark.ai/api/files/s/WwS0ezl3" alt="Colorful streets of Old San Juan Puerto Rico" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Old San Juan</span>
+        </div>
+      </div>
+
+      <div class="gallery-item color-item" data-category="travel" data-src="https://www.genspark.ai/api/files/s/Te0VyOL8" data-caption="Sea View Alley — Spanish Village">
+        <img src="https://www.genspark.ai/api/files/s/Te0VyOL8" alt="Colorful alley in Spanish coastal village" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Sea View Alley</span>
+        </div>
+      </div>
+
+      <div class="gallery-item color-item" data-category="travel" data-src="https://www.genspark.ai/api/files/s/49B6cgDH" data-caption="Sentry Box — El Morro Fort">
+        <img src="https://www.genspark.ai/api/files/s/49B6cgDH" alt="Sentry box tunnel at El Morro fort" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Sentry Box</span>
+        </div>
+      </div>
+
+      <div class="gallery-item color-item" data-category="travel" data-src="https://www.genspark.ai/api/files/s/oBmRIle8" data-caption="Old San Juan Panorama — From El Morro">
+        <img src="https://www.genspark.ai/api/files/s/oBmRIle8" alt="Old San Juan city view from El Morro fort" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>San Juan Panorama</span>
+        </div>
+      </div>
+
+      <div class="gallery-item color-item" data-category="travel" data-src="https://www.genspark.ai/api/files/s/SqVZTyUv" data-caption="El Morro Fort — Green Fields">
+        <img src="https://www.genspark.ai/api/files/s/SqVZTyUv" alt="El Morro fort with green grass fields" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>El Morro Fort</span>
+        </div>
+      </div>
+
+      <div class="gallery-item color-item" data-category="travel" data-src="https://www.genspark.ai/api/files/s/0wlgNaBu" data-caption="Ghana Harbor — West Africa in Color">
+        <img src="https://www.genspark.ai/api/files/s/0wlgNaBu" alt="Colorful Ghana fishing harbor" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Ghana Harbor</span>
+        </div>
+      </div>
+
+      <div class="gallery-item color-item" data-category="travel" data-src="https://www.genspark.ai/api/files/s/JXmJ4BtG" data-caption="Kwame Nkrumah Memorial — Accra, Ghana">
+        <img src="https://www.genspark.ai/api/files/s/JXmJ4BtG" alt="Kwame Nkrumah memorial monument Ghana" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Kwame Nkrumah Memorial</span>
+        </div>
+      </div>
+
+      <div class="gallery-item color-item" data-category="travel" data-src="https://www.genspark.ai/api/files/s/tZbsgQZC" data-caption="Cliffs of Moher — Ireland Panorama">
+        <img src="https://www.genspark.ai/api/files/s/tZbsgQZC" alt="Cliffs of Moher panoramic color view" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Cliffs of Moher</span>
+        </div>
+      </div>
+
+      <!-- Nature -->
+      <div class="gallery-item color-item" data-category="nature" data-src="https://www.genspark.ai/api/files/s/GsgvuTMD" data-caption="Green Iguana — Old San Juan Fort">
+        <img src="https://www.genspark.ai/api/files/s/GsgvuTMD" alt="Green iguana on fort wall Puerto Rico" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Green Iguana</span>
+        </div>
+      </div>
+
+      <div class="gallery-item color-item" data-category="nature" data-src="https://www.genspark.ai/api/files/s/3kOupCG8" data-caption="Mountain Railway — Alaska Wilderness">
+        <img src="https://www.genspark.ai/api/files/s/3kOupCG8" alt="Train on trestle bridge through Alaska mountains" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Alaska Railway</span>
+        </div>
+      </div>
+
+      <div class="gallery-item color-item" data-category="nature" data-src="https://www.genspark.ai/api/files/s/lPZfbab8" data-caption="Up & Away — Hot Air Balloon">
+        <img src="https://www.genspark.ai/api/files/s/lPZfbab8" alt="Green hot air balloon rising in sky" loading="lazy"/>
+        <div class="gallery-overlay">
+          <i class="fas fa-expand"></i>
+          <span>Up & Away</span>
+        </div>
+      </div>
+
+    </div><!-- /color grid -->
+  </section>
+
+  <!-- ====== PERSONAL PHOTOSHOOTS ====== -->
+  <section id="photoshoots" class="section">
+    <div class="section-header">
+      <span class="section-tag">Services</span>
+      <h2 class="section-title">Personal Photoshoots</h2>
+      <p class="section-desc">Every person has a story worth telling. Let me help tell yours — through the lens, on your terms.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-user"></i></div>
+        <h3>Individual Portraits</h3>
+        <p>One-on-one sessions crafted around your personality and vision. Studio or location — your call.</p>
+        <ul>
+          <li><i class="fas fa-check"></i> 1–2 hour session</li>
+          <li><i class="fas fa-check"></i> Multiple outfit changes</li>
+          <li><i class="fas fa-check"></i> Indoor or outdoor</li>
+          <li><i class="fas fa-check"></i> 20+ edited photos</li>
+        </ul>
+      </div>
+
+      <div class="service-card service-card--featured">
+        <div class="service-badge">Most Popular</div>
+        <div class="service-icon"><i class="fas fa-heart"></i></div>
+        <h3>Couples & Engagement</h3>
+        <p>Romantic, natural, and timeless. Capture the connection between you and your partner in a way you'll treasure forever.</p>
+        <ul>
+          <li><i class="fas fa-check"></i> 2 hour session</li>
+          <li><i class="fas fa-check"></i> Multiple locations</li>
+          <li><i class="fas fa-check"></i> Candid + posed styles</li>
+          <li><i class="fas fa-check"></i> 35+ edited photos</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-camera-retro"></i></div>
+        <h3>Brand & Creative</h3>
+        <p>Elevate your personal brand with imagery that speaks. Perfect for entrepreneurs, artists, and creators.</p>
+        <ul>
+          <li><i class="fas fa-check"></i> Concept consultation</li>
+          <li><i class="fas fa-check"></i> 2–3 hour session</li>
+          <li><i class="fas fa-check"></i> Social media ready</li>
+          <li><i class="fas fa-check"></i> 30+ edited photos</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-users"></i></div>
+        <h3>Family Sessions</h3>
+        <p>Preserve precious moments with the people who matter most. Natural, relaxed, and authentic family portraits.</p>
+        <ul>
+          <li><i class="fas fa-check"></i> Up to 6 people</li>
+          <li><i class="fas fa-check"></i> Outdoor preferred</li>
+          <li><i class="fas fa-check"></i> Kid-friendly approach</li>
+          <li><i class="fas fa-check"></i> 30+ edited photos</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-theater-masks"></i></div>
+        <h3>Black &amp; White Artistic</h3>
+        <p>My signature monochrome style applied to your portrait. Dramatic, timeless, and deeply emotive imagery.</p>
+        <ul>
+          <li><i class="fas fa-check"></i> 1.5 hour session</li>
+          <li><i class="fas fa-check"></i> Moody lighting setup</li>
+          <li><i class="fas fa-check"></i> Film-inspired editing</li>
+          <li><i class="fas fa-check"></i> 25+ edited photos</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <h3>Travel & Event</h3>
+        <p>Traveling somewhere special? I'll capture your journey with the same artistic eye I bring to every shoot.</p>
+        <ul>
+          <li><i class="fas fa-check"></i> Half or full day</li>
+          <li><i class="fas fa-check"></i> Multiple locations</li>
+          <li><i class="fas fa-check"></i> Street & candid style</li>
+          <li><i class="fas fa-check"></i> 50+ edited photos</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Testimonials -->
+    <div class="testimonials">
+      <h3 class="testimonials-title">What Clients Say</h3>
+      <div class="testimonials-grid">
+        <div class="testimonial">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"The black and white portraits were absolutely stunning. Every photo told a story. I couldn't have asked for a better experience."</p>
+          <span>— Mariana T.</span>
+        </div>
+        <div class="testimonial">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"Our engagement photos came out beautifully. The photographer made us feel completely at ease and the results were magical."</p>
+          <span>— James &amp; Sofia R.</span>
+        </div>
+        <div class="testimonial">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"My brand shoot was exactly what I needed. Professional, creative, and the photos elevated my entire online presence."</p>
+          <span>— Denise K.</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+  <section id="contact" class="section section-dark">
+    <div class="section-header">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title">Book a Session</h2>
+      <p class="section-desc">Ready to create something beautiful? Reach out and let's make it happen.</p>
+    </div>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <strong>Email</strong>
+            <span>hello@throughthelens.com</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-instagram" style="font-family: 'Font Awesome 6 Brands'"></i>
+          <div>
+            <strong>Instagram</strong>
+            <span>@throughthelens</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <strong>Based In</strong>
+            <span>Available Worldwide</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Jane Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="jane@email.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="session">Session Type</label>
+          <select id="session">
+            <option value="">Select a session type</option>
+            <option>Individual Portraits</option>
+            <option>Couples & Engagement</option>
+            <option>Brand & Creative</option>
+            <option>Family Sessions</option>
+            <option>Black & White Artistic</option>
+            <option>Travel & Event</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Tell me about your vision</label>
+          <textarea id="message" rows="5" placeholder="Describe what you have in mind..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-fill btn-full">Send Message <i class="fas fa-paper-plane"></i></button>
+        <p class="form-success" id="formSuccess">✅ Message sent! I'll be in touch soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Through The Lens</div>
+      <p class="footer-tagline">Capturing moments. Telling stories.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Through The Lens. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ====== LIGHTBOX ====== -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lbClose" aria-label="Close"><i class="fas fa-times"></i></button>
+    <button class="lightbox-prev" id="lbPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+    <button class="lightbox-next" id="lbNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+    <div class="lightbox-content">
+      <img id="lbImage" src="" alt="" />
+      <p id="lbCaption"></p>
+    </div>
+  </div>
+  <div id="lightboxOverlay" class="lightbox-overlay"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
